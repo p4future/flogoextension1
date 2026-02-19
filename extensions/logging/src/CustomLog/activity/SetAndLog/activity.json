@@ -1,0 +1,34 @@
+{
+    "name": "SetAndLog",
+    "version": "1.0.0",
+    "type": "flogo:activity",
+    "title": "SetAndLog",
+    "author": "Created by Flogo Extension Generator",
+    "display": {
+        "category": "CustomLog",
+        "visible": true,
+        "description": "",
+        "smallIcon": "icons/activity-icon@2x.png",
+	"largeIcon": "icons/activity-icon@3x.png"
+    },
+    "feature": {
+        "retry": {
+            "enabled": true
+        }
+    },
+    "ref": "github.com/p4future/flogo-enterprise-hub/extensions/CustomLog/src/activity/SetAndLog",
+    "settings": [
+
+    ],
+    "inputs": [
+
+        {
+            "name": "Input1",
+            "type": "string",
+            "required": true
+        }
+    ],
+    "outputs": [
+
+    ]
+}
