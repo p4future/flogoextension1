@@ -1,0 +1,18 @@
+# catalog-info.yaml
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: flogo-extension-1                 # Nome univoco nell'ambiente Backstage
+  title: Flogo Extension 1                # Titolo leggibile
+  description: "Estensione Flogo personalizzata per funzionalità aggiuntive"
+  annotations:
+    github.com/project-slug: p4future/flogoextension1
+    backstage.io/techdocs-ref: dir:.      # Se vuoi usare TechDocs per i docs
+  tags:
+    - flogo
+    - extension
+spec:
+  type: library                             # Specifica il tipo di componente (library, service, etc.)
+  owner: team-platform                      # Team o owner responsabile
+  lifecycle: experimental                   # lifecycle: experimental, production, deprecated
+  system: flogo-extensions                  # (opzionale) Raggruppamento di sistema/applicazione
